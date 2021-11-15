@@ -14,7 +14,7 @@ Exam Code: AZ-304
 
 Exam Format: PDF
 
-https://s3.amazonaws.com/1silo.penzu.com/photos/9142048/big/3_10_2021_4_22_31_PM.png?1636971928
+![](https://s3.amazonaws.com/1silo.penzu.com/photos/9142048/big/3_10_2021_4_22_31_PM.png?1636971928)
 
 **Order The DEMO File Of Microsoft AZ-304 Questions Answers**
 
