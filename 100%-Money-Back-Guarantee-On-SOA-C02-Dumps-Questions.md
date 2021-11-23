@@ -6,7 +6,7 @@ At times many candidates find the Amazon SOA-C02 certification exam preparation 
 
 The Amazon SOA-C02 dumps offered by Dumpspass4sure.com consist of SOA-C02 actual questions that are almost certain to appear in the Amazon exam, answered by experts of the subject. Using these Amazon **SOA-C02 Practice Question Answers** can give you a competitive edge in SOA-C02 AWS Sysops Administrator. The Amazon SOA-C02 pdf dumps are compatible with all digital devices, and hence you will find them easy to download on all devices. The feature will let you have seamless access to the SOA-C02 dumps wherever you are. You will find the Amazon SOA-C02 dumps prepared in a simple and easy to comprehend the format, letting you prepare for the SOA-C02 AWS Sysops Administrator confidently.
 
-https://media.proprofs.com/images/QM/user_images/3135119/1637663890.jpg
+![](https://media.proprofs.com/images/QM/user_images/3135119/1637663890.jpg)
 
 **Actual Amazon SOA-C02 Dumps With Verified Questions Answers**
 
