@@ -6,10 +6,15 @@ DAS-C01 exam dumps recognized by Dumpspass4sure.com is the secret to success. Cu
 
 **Certification Provider:** Amazon
 **Exam Code:** DAS-C01
+
 **Exam Name:** AWS Certified Data Analytics - Specialty
+
 **Related Certification:** Amazon Specialty
+
 **Exam Format:** MCQs
+
 **Exam Language:** English
+
 **COUPON CODE:** "XMAS-20"
 
 **100% Guaranteed Success With Amazon DAS-C01 Study Material**
