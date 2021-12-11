@@ -13,7 +13,8 @@ Whereas the Online Test Engine is the greatly genuine and beneficial test materi
 
 Like so, you may be totally fortified to solve the questions correctly close to no substance when. By the time conclude your practice you will obtain the perfect marks on the very earliest go. Thus, put in the request at Dumpspass4sure.com and obtain your up-to-date and exclusive Heroku-Architecture-Designer practice questions now.
  
-![](blob:https://medium.com/5b52a640-8d80-4b98-9346-44cb2096860c)
+![](https://cdn-images-1.medium.com/max/800/1*i6_haPjfRWG50OwbWt1yHA.jpeg)
+
 
 **Obtain Valid & Genuine Heroku-Architecture-Designer Practice Questions To Qualify Salesforce Certified Heroku Architecture Designer WI20 Exam**
  
