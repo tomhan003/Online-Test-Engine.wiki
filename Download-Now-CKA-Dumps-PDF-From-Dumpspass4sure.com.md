@@ -13,7 +13,7 @@ Whereas the Online Test Engine is the greatly genuine and beneficial test materi
 
 Like so, you may be totally fortified to solve the questions correctly close to no substance when. By the time conclude your practice you will obtain the perfect marks on the very earliest go. Thus, put in the request at Dumpspass4sure.com and obtain your up-to-date and exclusive CKA practice questions now.
 
-![](https://www.dumpspass4sure.com/linux-foundation/cka-dumps.html)
+![](https://miro.medium.com/max/1400/1*MVDFbGY9Q_H_z-Iuh3eKVA.jpeg)
  
 
 **Obtain Valid & Genuine CKA Practice Questions To Qualify Certified Kubernetes Administrator (CKA) Program Exam**
